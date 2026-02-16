@@ -1,0 +1,78 @@
+/* Section Navigation Container */
+.section-navigation {
+  padding: 2rem 1rem;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  margin-top: 2rem;
+}
+
+/* Number Navigation Container */
+.number-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Navigation Button Base */
+.nav-button {
+  padding: 0.5rem 0.75rem;
+  background-color: #1e1e2e;
+  color: #00ff88;
+  border: 2px solid #444;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.nav-button:hover {
+  border-color: #00ff88;
+  box-shadow: 0 0 8px rgba(0, 255, 136, 0.3);
+}
+
+/* Navigation Number Button */
+.nav-number {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  background-color: #1e1e2e;
+  color: #00ff88;
+  border: 2px solid #444;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.nav-number:hover {
+  border-color: #00ff88;
+  box-shadow: 0 0 8px rgba(0, 255, 136, 0.3);
+}
+
+/* Active Navigation Number */
+.nav-number.active {
+  background-color: #00ff88;
+  color: #000;
+  border-color: #00ff88;
+  box-shadow: 0 0 12px rgba(0, 255, 136, 0.5);
+}
+
+/* Fallback Loading Text */
+.fallback-text {
+  padding: 2rem;
+  text-align: center;
+  color: #aaa;
+}
+
+/* Code Example Title */
+.code-title {
+  margin-top: 1rem;
+}
+
+.code-title strong {
+  font-weight: bold;
+}
